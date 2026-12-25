@@ -2,7 +2,7 @@
 
 [English](README.en.md) | **Türkçe**
 
-[![CI](https://github.com/KayraDev0/factory_security_bot_ws/actions/workflows/ci.yml/badge.svg)](https://github.com/KayraDev0/factory_security_bot_ws/actions/workflows/ci.yml)
+[![CI](https://github.com/appsec0/factory_security_bot_ws/actions/workflows/ci.yml/badge.svg)](https://github.com/appsec0/factory_security_bot_ws/actions/workflows/ci.yml)
 ![ROS 2 Jazzy](https://img.shields.io/badge/ROS%202-Jazzy-22314E?logo=ros)
 ![Gazebo Harmonic](https://img.shields.io/badge/Gazebo-Harmonic-F58113)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
@@ -118,7 +118,7 @@ başlatmada geri yüklenir. Ayrıntı: [docs/PATROL_PLANNER.md](docs/PATROL_PLAN
 
 ```bash
 # 1. Klonla
-git clone https://github.com/KayraDev0/factory_security_bot_ws.git
+git clone https://github.com/appsec0/factory_security_bot_ws.git
 cd factory_security_bot_ws
 
 # 2. Sistem bağımlılıkları (apt araçları + rosdep ile tüm package.xml bağımlılıkları; sudo ister)
@@ -369,4 +369,4 @@ Firmware ikili olarak dağıtılırsa Andino'nun lisans bildirimi eşlik etmelid
 ## Lisans
 
 Bu depodaki kaynak kod [Apache License 2.0](LICENSE) ile lisanslanmıştır —
-Copyright 2026 KayraDev0. Yukarıda listelenen üçüncü taraf bileşenler kendi lisanslarına tabidir.
+Copyright 2026 appsec0. Yukarıda listelenen üçüncü taraf bileşenler kendi lisanslarına tabidir.

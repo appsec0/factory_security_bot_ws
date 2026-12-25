@@ -2,7 +2,7 @@
 
 **English** | [Türkçe](README.md)
 
-[![CI](https://github.com/KayraDev0/factory_security_bot_ws/actions/workflows/ci.yml/badge.svg)](https://github.com/KayraDev0/factory_security_bot_ws/actions/workflows/ci.yml)
+[![CI](https://github.com/appsec0/factory_security_bot_ws/actions/workflows/ci.yml/badge.svg)](https://github.com/appsec0/factory_security_bot_ws/actions/workflows/ci.yml)
 ![ROS 2 Jazzy](https://img.shields.io/badge/ROS%202-Jazzy-22314E?logo=ros)
 ![Gazebo Harmonic](https://img.shields.io/badge/Gazebo-Harmonic-F58113)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
@@ -120,7 +120,7 @@ reloaded on restart. Details: [docs/PATROL_PLANNER.md](docs/PATROL_PLANNER.md),
 
 ```bash
 # 1. Clone
-git clone https://github.com/KayraDev0/factory_security_bot_ws.git
+git clone https://github.com/appsec0/factory_security_bot_ws.git
 cd factory_security_bot_ws
 
 # 2. System dependencies (apt tools + all package.xml dependencies via rosdep; asks for sudo)
@@ -370,4 +370,4 @@ Andino repository. If a firmware binary is distributed, Andino's licence notice 
 ## License
 
 Source code in this repository is licensed under the [Apache License 2.0](LICENSE) —
-Copyright 2026 KayraDev0. The third-party components listed above are subject to their own licences.
+Copyright 2026 appsec0. The third-party components listed above are subject to their own licences.

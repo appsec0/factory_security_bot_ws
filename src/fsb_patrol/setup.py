@@ -17,8 +17,8 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='KayraDev0',
-    maintainer_email='203568992+KayraDev0@users.noreply.github.com',
+    maintainer='appsec0',
+    maintainer_email='203568992+appsec0@users.noreply.github.com',
     description='Patrol waypoint manager using Nav2',
     license='Apache-2.0',
     extras_require={
